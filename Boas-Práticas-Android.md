@@ -141,7 +141,7 @@ O nome do pacote principal deve ser nomeado como o seguinte padrão:
 | `utils`              | Contém todas as classes que não pertencem a nenhum grupo anterior, classes váriadas	podem ser guardadas no pacote útils				|
 | `services`           | Contém todas as interfaces não relacionadas a rede        																				|
 | `view`		       | Contém tudo relacionado a View do aplicativo.(activities, fragments, adapters, animations, customs, dialogs, fragments e notifications)|
-| `viewmodel`          | Contém todas as classes de auxilio e utilidades           																				|
+| `viewmodel`          | Contém as classes de ViewModel, onde é realizada a regra de negócio a ser apresentada nas views           																				|
 
 ### Nomeação de Classes
 --------------
